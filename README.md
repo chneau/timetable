@@ -1,5 +1,21 @@
 # timetable
 
-A timetable constrained with capacity.
+Capacity-constrained timetable library for Go.
 
-Example: Let's say a car has 4 passenger sits. People want to book places, this library is here to check it's doable (no more than 4 passengers on this car at anytime of the voyage).
+## Install
+
+```bash
+go get github.com/chneau/timetable
+```
+
+## Test
+
+```bash
+go test ./...
+```
+
+The public API is in `timetable.go`, with tests in `timetable_test.go`.
+
+## License
+
+MIT
