@@ -2,6 +2,8 @@
 
 Capacity-constrained timetable library for Go.
 
+`TimeTable[T]` is generic over a numeric capacity. Points are added with `Add(from, duration, capacity)`, validated with `When`, and can be combined with `Merge` or copied with `Clone`. `NoopWhen` is a pass-through implementation when no availability rule is needed.
+
 ## Install
 
 ```bash
